@@ -1,4 +1,4 @@
-*This activity has been created as part of the 42 curriculum by YOUR_42_LOGIN.*
+*This activity has been created as part of the 42 curriculum by baorabi.*
 
 # NetPractice
 
